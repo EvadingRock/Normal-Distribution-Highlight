@@ -1,0 +1,31 @@
+:root {
+    --tile-size: 15px;
+    --row-count: 59;
+}
+
+body {
+    margin: 0px;
+    height: 100%; 
+    overflow: hidden;
+}
+
+.tile {
+    background-color: #000000; /* Green */
+    display: inline-block;
+    height: var(--tile-size);
+    width: var(--tile-size);
+
+    transition: background-color 0.1s;
+}
+
+/*
+.tile:hover {
+    background-color: coral;
+}
+    */
+
+.grid {
+    display: grid;
+    grid-template-rows: repeat(var(--row-count), var(--tile-size));
+    overflow: hidden;
+}
